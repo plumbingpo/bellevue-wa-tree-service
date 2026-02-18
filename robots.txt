@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bellevuetrees.com/sitemap.xml
